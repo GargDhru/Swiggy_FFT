@@ -4,5 +4,11 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react(), tailwindcss()],
+  plugins: [react()],
+  server: {
+    host: '0.0.0.0',
+    allowedHosts: ['swiggy-fft.onrender.com'],
+  },
 })
+
+
